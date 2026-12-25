@@ -1,0 +1,416 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#061b17">
+
+<title>Merry Christmas Uncle & Family</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  background: radial-gradient(circle at top, #174b37, #061b17 75%);
+  color: white;
+  font-family: 'Poppins', sans-serif;
+  overflow-x: hidden;
+}
+
+#snow {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 3;
+}
+
+.container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 35px 18px;
+  position: relative;
+}
+
+.card {
+  width: 100%;
+  max-width: 750px;
+  padding: 55px 35px;
+  text-align: center;
+  border: 1px solid #d9b96d;
+  border-radius: 25px;
+  background: rgba(255,255,255,.045);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 0 70px #0008;
+  position: relative;
+  z-index: 2;
+  animation: appear 1.5s ease;
+}
+
+.top {
+  color: #eacb7c;
+  font-size: 11px;
+  letter-spacing: 5px;
+  text-transform: uppercase;
+}
+
+.tree {
+  font-size: 85px;
+  margin: 20px 0;
+  animation: float 3s ease-in-out infinite;
+}
+
+h1 {
+  font-family: 'Great Vibes', cursive;
+  color: #f3d58e;
+  font-size: clamp(55px, 10vw, 90px);
+  font-weight: 400;
+  text-shadow: 0 0 25px #e9c77b66;
+}
+
+h2 {
+  font-family: 'Playfair Display', serif;
+  color: white;
+  font-size: clamp(23px, 5vw, 35px);
+  margin: 15px 0 25px;
+}
+
+.message {
+  max-width: 570px;
+  margin: auto;
+  font-size: 14px;
+  font-weight: 300;
+  line-height: 2.2;
+  color: #eee8d9;
+}
+
+.message p {
+  margin-bottom: 15px;
+}
+
+.gold-line {
+  width: 100px;
+  height: 2px;
+  background: #eacb7c;
+  margin: 30px auto;
+}
+
+.bible {
+  color: #eacb7c;
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  font-size: 18px;
+  line-height: 1.8;
+}
+
+.reference {
+  font-size: 11px;
+  letter-spacing: 3px;
+  color: #c9b77f;
+  margin-top: 10px;
+}
+
+.gifts {
+  font-size: 35px;
+  margin-top: 25px;
+}
+
+.signature {
+  font-family: 'Great Vibes', cursive;
+  font-size: 36px;
+  color: #eacb7c;
+  margin-top: 30px;
+}
+
+.sender {
+  display: block;
+  font-family: 'Playfair Display', serif;
+  font-size: 21px;
+  font-weight: 600;
+  font-style: normal;
+  letter-spacing: 2px;
+  margin-top: 12px;
+  color: #f3d58e;
+}
+
+.footer {
+  font-size: 10px;
+  letter-spacing: 3px;
+  color: #b7c5b9;
+  margin-top: 30px;
+  line-height: 2;
+}
+
+.footer span {
+  color: #eacb7c;
+}
+
+button {
+  margin-top: 30px;
+  padding: 13px 25px;
+  background: transparent;
+  border: 1px solid #eacb7c;
+  border-radius: 30px;
+  color: #eacb7c;
+  cursor: pointer;
+  letter-spacing: 1px;
+  font-family: inherit;
+  transition: .3s;
+}
+
+button:hover {
+  background: #eacb7c;
+  color: #061b17;
+}
+
+@keyframes appear {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes float {
+  50% {
+    transform: translateY(-12px);
+  }
+}
+
+@media(max-width: 500px) {
+  .card {
+    padding: 40px 20px;
+  }
+
+  .message {
+    font-size: 12px;
+  }
+
+  .top {
+    font-size: 9px;
+    letter-spacing: 3px;
+  }
+
+  .bible {
+    font-size: 16px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<canvas id="snow"></canvas>
+
+<div class="container">
+
+  <div class="card">
+
+    <div class="top">
+      ✦ A Season of Love & Blessings ✦
+    </div>
+
+    <div class="tree">🎄</div>
+
+    <h1>Merry Christmas</h1>
+
+    <h2>To My Dear Uncle & Family ❤️</h2>
+
+    <div class="gold-line"></div>
+
+    <div class="message">
+
+      <p>
+        Dear Uncle and the entire family,
+      </p>
+
+      <p>
+        As we celebrate this beautiful season of Christmas,
+        I want to wish you all a very Merry Christmas!
+      </p>
+
+      <p>
+        May your home be filled with laughter, your hearts
+        with peace, and your lives with countless reasons
+        to be grateful.
+      </p>
+
+      <p>
+        May Almighty God continue to bless, protect,
+        strengthen and prosper every member of the family.
+        May His grace go before you, His love surround you,
+        and His favour remain with you throughout the coming year.
+      </p>
+
+      <p>
+        Thank you, Uncle, for your love, kindness and support.
+        I pray that this season brings renewed happiness,
+        greater blessings and beautiful memories to the family.
+      </p>
+
+      <p>
+        Wishing you all a wonderful Christmas celebration
+        and a prosperous New Year!
+      </p>
+
+    </div>
+
+    <div class="gold-line"></div>
+
+    <div class="bible">
+      "For unto us a child is born,
+      unto us a son is given."
+    </div>
+
+    <div class="reference">
+      ISAIAH 9:6
+    </div>
+
+    <div class="gifts">
+      🎁 ✨ 🎁
+    </div>
+
+    <div class="signature">
+      With love and warm wishes ❤️
+
+      <span class="sender">
+        — Ifechukwu Success
+      </span>
+    </div>
+
+    <div class="footer">
+      WISHING YOU A BLESSED CHRISTMAS
+      <br>
+      & A PROSPEROUS NEW YEAR
+      <br><br>
+      MADE WITH <span>♥</span> BY IFECHUKWU SUCCESS
+    </div>
+
+    <button onclick="shareGreeting()">
+      SHARE CHRISTMAS GREETINGS ↗
+    </button>
+
+  </div>
+
+</div>
+
+<script>
+
+// ============================
+// ANIMATED CHRISTMAS SNOWFALL
+// ============================
+
+const canvas = document.getElementById("snow");
+const ctx = canvas.getContext("2d");
+
+let flakes = [];
+
+function resize() {
+  canvas.width = window.innerWidth;
+  canvas.height = window.innerHeight;
+}
+
+window.addEventListener("resize", resize);
+resize();
+
+function createSnowflakes() {
+  flakes = [];
+
+  for (let i = 0; i < 100; i++) {
+    flakes.push({
+      x: Math.random() * canvas.width,
+      y: Math.random() * canvas.height,
+      size: Math.random() * 3 + 1,
+      speed: Math.random() * 1.5 + .5,
+      drift: Math.random() * .8 - .4
+    });
+  }
+}
+
+createSnowflakes();
+
+function animateSnow() {
+
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+  flakes.forEach(f => {
+
+    ctx.beginPath();
+    ctx.fillStyle = "rgba(255,255,255,.85)";
+    ctx.arc(f.x, f.y, f.size, 0, Math.PI * 2);
+    ctx.fill();
+
+    f.y += f.speed;
+    f.x += f.drift;
+
+    if (f.y > canvas.height) {
+      f.y = -5;
+      f.x = Math.random() * canvas.width;
+    }
+
+    if (f.x > canvas.width) f.x = 0;
+    if (f.x < 0) f.x = canvas.width;
+
+  });
+
+  requestAnimationFrame(animateSnow);
+}
+
+animateSnow();
+
+
+// ============================
+// SHARE CHRISTMAS GREETINGS
+// ============================
+
+async function shareGreeting() {
+
+  const data = {
+    title: "Merry Christmas Uncle & Family",
+    text: "Merry Christmas to my dear Uncle and the entire family! May God bless you all abundantly. With love, Ifechukwu Success. ❤️🎄",
+    url: window.location.href
+  };
+
+  if (navigator.share) {
+
+    try {
+      await navigator.share(data);
+    } catch (error) {
+      if (error.name !== "AbortError") {
+        console.log(error);
+      }
+    }
+
+  } else {
+
+    try {
+      await navigator.clipboard.writeText(
+        data.text + " " + data.url
+      );
+
+      alert("Christmas greeting copied successfully!");
+
+    } catch (error) {
+      alert("Please copy your website link to share.");
+    }
+
+  }
+
+}
+
+</script>
+
+</body>
+</html>
